@@ -1,1 +1,4 @@
 # Tip-project
+
+## Trainings
+- prepartaions
